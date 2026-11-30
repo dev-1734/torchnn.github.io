@@ -1,21 +1,21 @@
 {
   "status": "ok",
   "feed": "evidence.json",
-  "feedSha256": "6031d7aaef6a46da1f976ecca77736ecd105ade492dd614f07b404f4e1e7714f",
+  "feedSha256": "d5566b7973456611bbc3079ab3f88ef1a5decd35a227c14c5eddf0f7f8978efc",
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T18:42:24.325908+00:00",
-  "itemCount": 7942,
-  "sourceItemCount": 8201,
+  "generatedAt": "2026-11-30T01:57:06.764152+00:00",
+  "itemCount": 7946,
+  "sourceItemCount": 8205,
   "platformCounts": {
     "blind": 186,
-    "pann": 268,
-    "dogdrip": 237,
     "ruliweb": 381,
-    "dcinside": 1007,
+    "dcinside": 1009,
     "bobaedream": 114,
+    "mlbpark": 514,
+    "pann": 268,
+    "inven": 347,
     "clien": 131,
-    "inven": 346,
-    "mlbpark": 513,
+    "dogdrip": 237,
     "x": 3384,
     "tiktok": 691,
     "instagram": 925,
@@ -218,8 +218,8 @@
       "fmkorea": 1
     },
     "twice": {
-      "ruliweb": 17,
       "pann": 18,
+      "ruliweb": 17,
       "mlbpark": 47,
       "blind": 5,
       "dcinside": 48,
@@ -333,8 +333,8 @@
       "x": 17
     },
     "babymonster": {
-      "blind": 4,
       "pann": 4,
+      "blind": 4,
       "ruliweb": 5,
       "dcinside": 6,
       "bobaedream": 2,
@@ -509,14 +509,14 @@
       "tiktok": 2
     },
     "fifty-fifty": {
-      "blind": 2,
       "pann": 2,
       "ruliweb": 4,
-      "dcinside": 4,
+      "dcinside": 5,
       "bobaedream": 1,
-      "inven": 5,
+      "inven": 6,
       "clien": 2,
-      "mlbpark": 5,
+      "mlbpark": 6,
+      "blind": 2,
       "dogdrip": 5,
       "x": 16,
       "tiktok": 7
@@ -524,9 +524,9 @@
     "the-black-skirts": {
       "blind": 1,
       "ruliweb": 1,
+      "dcinside": 5,
       "bobaedream": 1,
       "mlbpark": 1,
-      "dcinside": 4,
       "tiktok": 5,
       "x": 11
     },
@@ -691,13 +691,13 @@
     }
   },
   "itemsWithMediaByPlatform": {
-    "pann": 75,
     "ruliweb": 142,
-    "dcinside": 129,
     "bobaedream": 87,
+    "mlbpark": 106,
+    "pann": 75,
+    "dcinside": 130,
     "clien": 69,
     "inven": 125,
-    "mlbpark": 106,
     "dogdrip": 123,
     "x": 1784,
     "tiktok": 691,
