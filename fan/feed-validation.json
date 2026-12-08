@@ -1,20 +1,20 @@
 {
   "status": "ok",
   "feed": "evidence.json",
-  "feedSha256": "785e382d4edfd003103094309f911677b80c339a5f0cb319f65b71361452fc9d",
+  "feedSha256": "c98b4dd9e64bd82f7888b766d3279ec427ea252b5f86185f74870e2fd9b051a8",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T06:46:13.542528+00:00",
-  "itemCount": 8076,
-  "sourceItemCount": 8338,
+  "generatedAt": "2026-12-08T21:57:40.340281+00:00",
+  "itemCount": 8085,
+  "sourceItemCount": 8347,
   "platformCounts": {
+    "pann": 288,
+    "ruliweb": 402,
+    "dcinside": 1038,
+    "bobaedream": 119,
+    "inven": 368,
+    "clien": 145,
+    "mlbpark": 534,
     "blind": 199,
-    "pann": 287,
-    "ruliweb": 400,
-    "dcinside": 1036,
-    "bobaedream": 118,
-    "inven": 367,
-    "clien": 144,
-    "mlbpark": 533,
     "dogdrip": 236,
     "x": 3384,
     "tiktok": 691,
@@ -98,8 +98,8 @@
       "fmkorea": 1
     },
     "stray-kids": {
-      "pann": 8,
       "bobaedream": 2,
+      "pann": 8,
       "blind": 4,
       "ruliweb": 6,
       "dcinside": 37,
@@ -128,11 +128,11 @@
       "fmkorea": 1
     },
     "nct": {
+      "bobaedream": 2,
       "blind": 2,
       "pann": 18,
       "ruliweb": 4,
       "dcinside": 28,
-      "bobaedream": 2,
       "inven": 4,
       "clien": 2,
       "mlbpark": 6,
@@ -247,24 +247,24 @@
       "fmkorea": 1
     },
     "aespa": {
-      "bobaedream": 4,
+      "ruliweb": 21,
       "blind": 9,
-      "pann": 18,
-      "dcinside": 52,
-      "inven": 24,
-      "clien": 3,
-      "ruliweb": 20,
+      "pann": 19,
+      "dcinside": 53,
+      "bobaedream": 5,
+      "inven": 25,
+      "clien": 4,
+      "mlbpark": 34,
       "dogdrip": 11,
-      "mlbpark": 33,
       "tiktok": 21,
       "x": 137,
       "instagram": 38,
       "fmkorea": 1
     },
     "kiiikiii": {
-      "ruliweb": 3,
       "pann": 1,
-      "dcinside": 48,
+      "ruliweb": 4,
+      "dcinside": 49,
       "bobaedream": 2,
       "inven": 2,
       "clien": 1,
@@ -304,9 +304,9 @@
       "fmkorea": 1
     },
     "hearts2hearts": {
+      "ruliweb": 7,
       "blind": 3,
       "pann": 5,
-      "ruliweb": 7,
       "dcinside": 52,
       "bobaedream": 2,
       "inven": 14,
@@ -434,12 +434,12 @@
       "x": 16
     },
     "tuide": {
+      "ruliweb": 3,
       "blind": 2,
       "pann": 6,
       "dcinside": 6,
       "bobaedream": 1,
       "inven": 2,
-      "ruliweb": 3,
       "mlbpark": 5,
       "dogdrip": 1,
       "x": 21,
@@ -625,8 +625,8 @@
       "dogdrip": 3
     },
     "allday-project": {
-      "inven": 3,
       "bobaedream": 1,
+      "inven": 3,
       "blind": 1,
       "pann": 1,
       "ruliweb": 2,
@@ -650,8 +650,8 @@
       "dogdrip": 2
     },
     "treasure": {
-      "pann": 2,
       "bobaedream": 2,
+      "pann": 2,
       "blind": 2,
       "ruliweb": 4,
       "dcinside": 6,
@@ -662,8 +662,8 @@
       "x": 13
     },
     "boynextdoor": {
-      "pann": 5,
       "bobaedream": 1,
+      "pann": 5,
       "mlbpark": 4,
       "blind": 1,
       "ruliweb": 2,
@@ -689,13 +689,13 @@
     }
   },
   "itemsWithMediaByPlatform": {
-    "pann": 83,
-    "ruliweb": 157,
+    "pann": 84,
+    "ruliweb": 159,
     "bobaedream": 89,
+    "inven": 137,
+    "clien": 77,
+    "dcinside": 139,
     "mlbpark": 116,
-    "inven": 136,
-    "clien": 76,
-    "dcinside": 138,
     "dogdrip": 121,
     "x": 1784,
     "tiktok": 691,
