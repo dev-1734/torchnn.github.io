@@ -1,20 +1,20 @@
 {
   "status": "ok",
   "feed": "evidence.json",
-  "feedSha256": "d3e5ef60c83717e8d542855693aa61c6459486d4ba6fe456f65fee13995ce787",
+  "feedSha256": "7b5a0611088d46c9f23b45187d82d247a32b73cbe7604ebc0a564dcf29cadc52",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T17:16:50.709080+00:00",
-  "itemCount": 8398,
-  "sourceItemCount": 8669,
+  "generatedAt": "2026-12-24T00:20:30.493902+00:00",
+  "itemCount": 8403,
+  "sourceItemCount": 8674,
   "platformCounts": {
-    "blind": 224,
+    "mlbpark": 579,
     "pann": 332,
-    "dogdrip": 284,
-    "ruliweb": 430,
+    "ruliweb": 431,
+    "dogdrip": 286,
+    "clien": 167,
+    "blind": 224,
     "bobaedream": 134,
     "inven": 417,
-    "clien": 166,
-    "mlbpark": 578,
     "dcinside": 1086,
     "x": 3384,
     "tiktok": 691,
@@ -98,8 +98,8 @@
       "fmkorea": 1
     },
     "stray-kids": {
-      "inven": 6,
       "pann": 9,
+      "inven": 6,
       "dogdrip": 5,
       "bobaedream": 2,
       "blind": 4,
@@ -373,8 +373,8 @@
       "x": 12
     },
     "enhypen": {
-      "blind": 3,
       "pann": 7,
+      "blind": 3,
       "ruliweb": 2,
       "bobaedream": 1,
       "dogdrip": 3,
@@ -511,24 +511,24 @@
       "tiktok": 2
     },
     "fifty-fifty": {
-      "pann": 2,
+      "pann": 3,
+      "ruliweb": 5,
+      "dogdrip": 7,
+      "clien": 4,
+      "mlbpark": 7,
       "dcinside": 6,
       "bobaedream": 1,
       "inven": 7,
-      "clien": 3,
-      "ruliweb": 4,
-      "mlbpark": 6,
       "blind": 2,
-      "dogdrip": 5,
       "x": 16,
       "tiktok": 7
     },
     "the-black-skirts": {
+      "mlbpark": 1,
       "dcinside": 6,
       "bobaedream": 1,
       "blind": 1,
       "ruliweb": 1,
-      "mlbpark": 1,
       "tiktok": 5,
       "x": 11
     },
@@ -602,8 +602,8 @@
       "x": 18
     },
     "txt": {
-      "inven": 3,
       "pann": 5,
+      "inven": 3,
       "mlbpark": 3,
       "dcinside": 6,
       "clien": 2,
@@ -692,13 +692,13 @@
     }
   },
   "itemsWithMediaByPlatform": {
+    "mlbpark": 138,
     "pann": 102,
-    "dogdrip": 172,
-    "ruliweb": 180,
+    "ruliweb": 181,
+    "dogdrip": 174,
+    "clien": 93,
     "bobaedream": 99,
-    "clien": 92,
     "inven": 169,
-    "mlbpark": 137,
     "dcinside": 163,
     "x": 1784,
     "tiktok": 691,
